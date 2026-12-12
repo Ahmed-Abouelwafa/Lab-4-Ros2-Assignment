@@ -1,0 +1,4 @@
+<launch>
+    <node pkg="task4_pkg" exec= "image_publisher" name="image_publisher" output="screen" />
+    <node pkg="task4_pkg" exec= "detection" name="detection" output="screen" />
+</launch>
